@@ -1,0 +1,10 @@
+{
+  "name": "reissbrett-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^3.22.0"
+  }
+}
